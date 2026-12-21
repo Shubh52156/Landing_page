@@ -63,6 +63,7 @@ body {
     font-size: 18px;
     color: #E5E7EB;
     padding: 0px 20px 0px 5px;
+    text-align: left;
 }
 
 .banner-text .button{
@@ -71,4 +72,29 @@ body {
     border-radius: 8px;
     padding: 14px;
     margin: 8px;
+}
+
+.article{
+    justify-content: center;
+    text-align: center;
+    margin-top: 80px;
+}
+
+.article h1{
+    justify-content: center;
+    text-align: center;
+    font-size: 36px;
+    font-weight: 600;
+    color: #1F2937;
+}
+
+.article .sticker{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 5%;
+    /* gap 30px; */
+}
+
+.article .sticker p{
+    margin-top: 10px;
 }
